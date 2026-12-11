@@ -4,7 +4,8 @@
 ### You can call me Harper, I'm from Poland and I'm a young aspirant.
 Well I'm quite young to be here, apparently. I don't know THAT much, though I'm working on improving my portfolio and I really wanna make cool FOSS for everybody :3
 
-## 🛠 Skills
+
+## Skills
 HTML, CSS, some Rust
 
 ## Feedback
